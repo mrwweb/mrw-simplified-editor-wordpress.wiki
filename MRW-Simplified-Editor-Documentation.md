@@ -1,0 +1,1 @@
+This wiki is for detailed documentation and code examples of plugin hooks.
