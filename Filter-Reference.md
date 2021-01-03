@@ -16,7 +16,7 @@
 - `mrw_block_editor_hide_color_palette` - Whether to display the default or theme color palette. Defaults to true (hide it). Does not hide color palette if the active theme registers its own custom palette with `add_theme_support( 'editor-color-palette' )`.
 - `mrw_block_editor_hide_gradient_presets` - Whether to display the default or theme  gradient presets. Defaults to true (hide it). Does not hide gradients registered by the active theme with `add_theme_support( 'editor-gradient-presets' )`.
 
-## Classic Editor Filters
+## Classic Editor / Classic Block Filters
 
 - `mrw_mce_text_style` - Add custom text/formatting styles to the Styleselect options
 
