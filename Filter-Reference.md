@@ -1,5 +1,7 @@
 ## Block Editor Filters
 
+[Code examples of most filters.](https://github.com/mrwweb/mrw-simplified-editor-wordpress/wiki/Filter-Reference)
+
 - `mrw_hidden_blocks` - Array of blocks hidden by default.
 - `mrw_jetpack_hidden_blocks` - Array of blocks _without `jetpack/` prefix_ to hide.
 - `mrw_hidden_block_styles` - Nested array of core blocks and their style variations. Unset either an entire block's worth of variations or a specific one to _show_ it.
