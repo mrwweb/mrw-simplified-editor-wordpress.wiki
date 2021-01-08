@@ -4,6 +4,7 @@
 
 - `mrw_hidden_blocks` - Array of blocks hidden by default.
 - `mrw_jetpack_hidden_blocks` - Array of blocks _without `jetpack/` prefix_ to hide.
+- `mrw_hidden_embeds` - Array of embed blocks variations hidden by default. (New in v2.4.0. Blocks were previously hidden by `mrw_hidden_blocks` which stopped working in WordPress 5.6.)
 - `mrw_hidden_block_styles` - Nested array of core blocks and their style variations. Unset either an entire block's worth of variations or a specific one to _show_ it.
 - `mrw_hidden_block_editor_settings` - An array of Block Settings hidden by the editor. Current hidden settings:
 	- `drop-cap` - Drop Cap setting for Paragraph Block
