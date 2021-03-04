@@ -3,16 +3,16 @@
 ### Hide or Unhide a Block
 
 ```php
-add_filter( 'mrw_disabled_blocks', 'show_verse_hide_comments' );
-function show_verse_hide_comments( $disabled_blocks ) {
+add_filter( 'mrw_hidden_blocks', 'show_verse_hide_comments' );
+function show_verse_hide_comments( $blocks ) {
 
 	// Unhide the Verse Block (hidden by default)
-	$disabled_blocks = array_diff( $disabled_blocks, array( 'core/verse' ) );
+	$blocks = array_diff( $blocks, array( 'core/verse' ) );
 
 	// Hide the Latest Comments block (not hidden by default)
-	$disabled_blocks[] = 'core/latest-comments';
+	$blocks[] = 'core/latest-comments';
 
-	return $disabled_blocks;
+	return $blocks;
 
 }
 ```
@@ -20,19 +20,19 @@ function show_verse_hide_comments( $disabled_blocks ) {
 ### Unhide default Block Variations hidden by the plugin
 
 ```php
-add_filter( 'mrw_disabled_style_variations', 'show_rounded_img_and_separator_styles' );
-function show_rounded_img_and_separator_styles( $disabled_style_variations ) {
+add_filter( 'mrw_hidden_block_styles', 'show_rounded_img_and_separator_styles' );
+function show_rounded_img_and_separator_styles( $styles ) {
 
 	// Unhide (show) one specific variation for a block type
-	$disabled_style_variations['core/image'] = array_diff(
-		$disabled_style_variations['core/image'],
+	$styles['core/image'] = array_diff(
+		$styles['core/image'],
 		array( 'rounded')
 	);
 
 	// Unhide (show) *all* variations for a block type
-	unset( $disabled_style_variations['core/separator'] );
+	unset( $styles['core/separator'] );
 
-	return $disabled_style_variations;
+	return $styles;
 
 }
 ```
@@ -40,7 +40,7 @@ function show_rounded_img_and_separator_styles( $disabled_style_variations ) {
 ### Show Editor Settings hidden by the plugin
 
 ```php
-add_filter( 'mrw_block_editor_disable_settings', 'show_drop_cap_heading_1' );
+add_filter( 'mrw_hidden_block_editor_settings', 'show_drop_cap_heading_1' );
 function show_drop_cap_heading_1( $features ) {
 	return array_diff( $features, array( 'drop-cap', 'heading-1' ) );
 }
