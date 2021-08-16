@@ -17,6 +17,11 @@ function show_verse_hide_comments( $blocks ) {
 }
 ```
 
+### Unhide all Query Blocks
+```php
+add_filter( 'mrw_hidden_query_blocks', '__return_empty_array' );
+```
+
 ### Unhide default Block Variations hidden by the plugin
 
 ```php
