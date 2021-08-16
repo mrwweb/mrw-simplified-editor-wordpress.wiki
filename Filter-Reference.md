@@ -1,6 +1,6 @@
 ## Block Editor Filters
 
-[Code examples of most filters.](https://github.com/mrwweb/mrw-simplified-editor-wordpress/wiki/Filter-Reference)
+[Code examples of most filters.](https://github.com/mrwweb/mrw-simplified-editor-wordpress/wiki/Filter-Code-Examples)
 
 - `mrw_hidden_blocks` - Array of blocks hidden by default. You can also use the following filters (v2.5.0+) to completely unhide a category of hidden blocks:
         - `mrw_hidden_core_blocks` - Array of hidden text and media blocks.
