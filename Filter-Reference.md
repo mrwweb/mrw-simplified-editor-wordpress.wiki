@@ -2,11 +2,13 @@
 
 [Code examples of most filters.](https://github.com/mrwweb/mrw-simplified-editor-wordpress/wiki/Filter-Code-Examples)
 
-- `mrw_hidden_blocks` - Array of blocks hidden by default. You can also use the following filters (v2.5.0+) to completely unhide a category of hidden blocks:
+- `mrw_hidden_blocks` - Array of blocks that are hidden by default. You can also use the following filters (v2.5.0+) to completely unhide a category of hidden blocks:
+
         - `mrw_hidden_core_blocks` - Array of hidden text and media blocks.
         - `mrw_hidden_widget_blocks` - Array of hidden widget blocks.
         - `mrw_hidden_query_blocks` - Array of the query block and all post blocks.
         - `mrw_hidden_site_blocks` - Array of all full site editing blocks.
+
 - `mrw_jetpack_hidden_blocks` - Array of blocks _without `jetpack/` prefix_ to hide.
 - `mrw_hidden_embeds` - Array of embed blocks variations hidden by default. (New in v2.4.0. Blocks were previously hidden by `mrw_hidden_blocks` which stopped working in WordPress 5.6.)
 - `mrw_hidden_block_styles` - Nested array of core blocks and their style variations. Unset either an entire block's worth of variations or a specific one to _show_ it.
