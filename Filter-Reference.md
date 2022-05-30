@@ -14,7 +14,7 @@
 	- `block-directory` - The built in directory for adding custom block plugins
 	- `border`
 	- `border-radius`
-        - 'default-color-palette' - The default color palette show in addition to the theme-defined palette
+	- 'default-color-palette' - The default color palette show in addition to the theme-defined palette
 	- `default-style-variation` - Option to select a default style variation
 	- `drop-cap` - Drop Cap setting for Paragraph Block
 	- `heading-1` - Heading 1 option in Heading Block
