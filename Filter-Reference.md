@@ -13,16 +13,25 @@
 - `mrw_hidden_embeds` - Array of embed blocks variations hidden by default. (New in v2.4.0. Blocks were previously hidden by `mrw_hidden_blocks` which stopped working in WordPress 5.6.)
 - `mrw_hidden_block_styles` - Nested array of core blocks and their style variations. Unset either an entire block's worth of variations or a specific one to _show_ it.
 - `mrw_hidden_block_editor_settings` - An array of Block Settings hidden by the editor. Current hidden settings:
+	- `block-directory` - The built in directory for adding custom block plugins
+	- `border`
+	- `border-radius`
+        - 'default-color-palette' - The default color palette show in addition to the theme-defined palette
+	- `default-style-variation` - Option to select a default style variation
 	- `drop-cap` - Drop Cap setting for Paragraph Block
-	- `image-file-upload` - Button to upload image directly rather than through Media Library in Image, Cover, Media & Text, and Gallery Blocks.
-	- `image-url` - Button to insert image from a URL rather than uploaded to Media Library in Image, Cover, Media & Text, and Gallery Blocks.
 	- `heading-1` - Heading 1 option in Heading Block
 	- `heading-5` - Heading 5 option in Heading Block
 	- `heading-6` - Heading 6 option in Heading Block
 	- `image-dimensions` - Pixel and percentage sizing of images in Image Block
+	- `image-file-upload` - Button to upload image directly rather than through Media Library in Image, Cover, Media & Text, and Gallery Blocks.
+	- `image-url` - Button to insert image from a URL rather than uploaded to Media Library in Image, Cover, Media & Text, and Gallery Blocks.
+	- `letter-spacing`
+	- `line-height`
 	- `new-tabs` - Option to open links in new tabs for links, buttons, and images
-	- `block-directory` - The built in directory for adding custom block plugins
-	- `default-style-variation` - Option to select a default style variation
+	- `padding`
+	- `pullquote-border`
+	- `spacing`
+	- `text-transform`
 - `mrw_block_editor_hide_color_palette` - Whether to display the default or theme color palette. Defaults to true (hide it). Does not hide color palette if the active theme registers its own custom palette with `add_theme_support( 'editor-color-palette' )`.
 - `mrw_block_editor_hide_gradient_presets` - Whether to display the default or theme  gradient presets. Defaults to true (hide it). Does not hide gradients registered by the active theme with `add_theme_support( 'editor-gradient-presets' )`.
 
