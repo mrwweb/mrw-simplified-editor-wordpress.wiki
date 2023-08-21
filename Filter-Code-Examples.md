@@ -3,14 +3,19 @@
 ### Hide or Unhide a Block
 
 ```php
-add_filter( 'mrw_hidden_blocks', 'show_verse_hide_comments' );
-function show_verse_hide_comments( $blocks ) {
+add_filter( 'mrw_hidden_blocks', 'show_verse_hide_comments', 10, 2 );
+function show_verse_hide_comments( $blocks, $context ) {
 
 	// Unhide the Verse Block (hidden by default)
 	$blocks = array_diff( $blocks, array( 'core/verse' ) );
 
-	// Hide the Latest Comments block (not hidden by default)
-	$blocks[] = 'core/latest-comments';
+        // Unhide the details block only in the Site Editor
+        if( $context === 'site-editor' ) {
+            $blocks = array_diff( $blocks, array( 'core/details' ) );
+        }
+
+	// Hide the Cover block (not hidden by default)
+	$blocks[] = 'core/cover';
 
 	return $blocks;
 
