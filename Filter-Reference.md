@@ -41,7 +41,7 @@
 	- `padding` - Block padding
 	- `pullquote-border` - Border setting specifically for the pullquote
 	- `spacing` - Setting for spacing between blocks
-	- `sticky-postion` - The position selector for the Group block
+	- `sticky-position` - The position selector for the Group block
 	- `text-deocration` - Text decoration
 	- `text-orientation` - Text orientation
 	- `text-transform` - Text transform
