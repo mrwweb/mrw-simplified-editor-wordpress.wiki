@@ -42,7 +42,8 @@
 	- `pullquote-border` - Border setting specifically for the pullquote
 	- `spacing` - Setting for spacing between blocks
 	- `sticky-position` - The position selector for the Group block
-	- `text-deocration` - Text decoration
+	- `text-decoration` - Text decoration
+	- `text-shadow` - Text shadow
 	- `text-orientation` - Text orientation
 	- `text-transform` - Text transform
 - `mrw_block_editor_hide_color_palette` - Whether to display the default or theme color palette. Defaults to true (hide it). Does not hide color palette if the active theme registers its own custom palette with `add_theme_support( 'editor-color-palette' )`.
